@@ -179,6 +179,12 @@ Open [http://localhost:3000](http://localhost:3000)
 - Add `uploads/` to `.gitignore` before pushing.
 
 ---
+## 🌐 Live Demo
+
+**Live App:** https://bgremover-7joadedyz-me122.vercel.app
+
+**GitHub:** https://github.com/anshika-bharti-02/bgremover
+
 
 ## 🔮 Future Enhancements
 
